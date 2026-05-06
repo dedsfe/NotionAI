@@ -1,0 +1,33 @@
+{
+  "name": "notionai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CLI-first Notion assistant with BYOK LLM planning and editorial formatting.",
+  "type": "module",
+  "bin": {
+    "agent": "./dist/cli.js"
+  },
+  "scripts": {
+    "agent": "node --import tsx ./src/cli.ts",
+    "build": "tsc -p tsconfig.json",
+    "doctor": "node --import tsx ./src/cli.ts doctor",
+    "inspect": "node --import tsx ./src/cli.ts inspect",
+    "smoke": "node --import tsx ./src/cli.ts smoke",
+    "test": "node --import tsx --test tests/**/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=25.0.0"
+  },
+  "dependencies": {
+    "@notionhq/client": "latest",
+    "commander": "latest",
+    "dotenv": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsx": "latest",
+    "typescript": "latest"
+  }
+}

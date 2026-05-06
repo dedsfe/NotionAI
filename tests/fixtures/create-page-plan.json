@@ -1,0 +1,43 @@
+{
+  "intent": "Create a launch brief page",
+  "rationale": "The user wants a styled page for a launch brief in Notion.",
+  "profile": "document",
+  "needsConfirmation": true,
+  "actions": [
+    {
+      "id": "create-brief",
+      "type": "create_page",
+      "description": "Create a launch brief page under the default parent page.",
+      "requiresConfirmation": true,
+      "parent": {
+        "kind": "page",
+        "parentPageId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa"
+      },
+      "draft": {
+        "title": "Launch Brief",
+        "summary": "Working page for the May launch.",
+        "profile": "document",
+        "iconEmoji": "🚀",
+        "blocks": [
+          {
+            "type": "heading_2",
+            "text": "Context"
+          },
+          {
+            "type": "paragraph",
+            "text": "**May launch** needs a clear plan."
+          },
+          {
+            "type": "bulleted_list_item",
+            "text": "Define owners"
+          },
+          {
+            "type": "image",
+            "url": "https://example.com/reference.png",
+            "caption": "Reference image"
+          }
+        ]
+      }
+    }
+  ]
+}

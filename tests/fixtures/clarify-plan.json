@@ -1,0 +1,8 @@
+{
+  "intent": "Update a roadmap page",
+  "rationale": "The search context contains multiple possible roadmap pages.",
+  "profile": "operational",
+  "needsConfirmation": false,
+  "clarifyingQuestion": "I found more than one roadmap page. Which one should I update?",
+  "actions": []
+}
